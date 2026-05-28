@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* light mode */
+:root {
+  --primary: 64 161 152;
+  --secondary: 144 163 191;
+  --white: 255 255 255;
+
+  --gray-50: 240 240 240;
+  --gray-100: 243 245 247;
+  --gray-200: 195 212 233;
+  --gray-300: 246 247 249;
+  --gray-400: 234 236 241;
+  --gray-900: 89 103 128;
+
+  --blue-400: 235 244 255;
+  --blue-500: 26 32 44;
+  --blue-600: 20 23 31;
+  --blue-900: 28 30 35;
+
+  --green-300: 127 181 25;
+  --green-400: 51 185 56;
+
+  --red-500: 255 68 35;
+  --yellow-500: 255 176 32;
+
+  --pink: 235 124 166;
+  --blush: 255 172 200;
+  --purple: 204 111 248;
+  --sky: 92 175 252;
+  --lavender: 161 169 254;
+}
+
+/* dark mode */
+.dark {
+  --primary: 83 184 174;
+  --secondary: 155 168 187;
+  --white: 0 0 0;
+
+  --gray-50: 29 38 49;
+  --gray-100: 36 48 63;
+  --gray-200: 43 54 67;
+  --gray-300: 51 65 85;
+  --gray-400: 71 85 105;
+  --gray-900: 155 168 187;
+
+  --blue-400: 35 48 68;
+  --blue-500: 232 237 244;
+  --blue-600: 203 213 225;
+  --blue-900: 248 250 252;
+
+  --green-300: 146 197 51;
+  --green-400: 74 222 128;
+
+  --red-500: 255 92 66;
+  --yellow-500: 255 200 87;
+
+  --pink: 240 147 183;
+  --blush: 255 191 211;
+  --purple: 217 141 255;
+  --sky: 116 187 255;
+  --lavender: 188 195 255;
+}
+
+/* hide scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Date picker overrides */
+
+.react-datepicker {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  border: 1px solid #f3f5f7 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.react-datepicker__header {
+  background: #fff !important;
+  border-bottom: 1px solid #f3f5f7 !important;
+  padding-top: 12px !important;
+}
+
+.react-datepicker__current-month {
+  color: #1a202c !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+
+html.dark .react-datepicker__current-month {
+  color: #fff !important;
+}
+
+.react-datepicker__day-name {
+  color: #90a3bf !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+
+.react-datepicker__day {
+  color: #1a202c !important;
+  font-size: 13px !important;
+  border-radius: 8px !important;
+  transition: all 0.15s ease;
+}
+
+.react-datepicker__day:hover {
+  background: #f3f5f7 !important;
+  border-radius: 8px !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--range-start,
+.react-datepicker__day--range-end {
+  background: #40a198 !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
+
+.react-datepicker__day--in-range {
+  background: rgba(64, 161, 152, 0.8) !important;
+  color: #40a198 !important;
+  border-radius: 0 !important;
+}
+
+.react-datepicker__day--in-selecting-range {
+  background: rgba(64, 161, 152, 0.8) !important;
+  color: #40a198 !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background: rgba(64, 161, 152, 0.8) !important;
+  color: #40a198 !important;
+  border-radius: 8px !important;
+}
+
+.react-datepicker__day--outside-month {
+  color: #c3d4e9 !important;
+}
+
+html.dark .react-datepicker__day--outside-month {
+  color: #fff !important;
+}
+.react-datepicker__navigation-icon::before {
+  border-color: #596780 !important;
+}
+
+.react-datepicker__navigation:hover *::before {
+  border-color: #40a198 !important;
+}
+
+.apexcharts-xaxis-texts-g text {
+  transition: all 0.3s ease;
+}
+
+/* YearPicker popover calendar — align month label + year dropdown in header */
+.year-picker-calendar .rdp-dropdowns > span:first-child {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  color: #1a202c;
+}
+html.dark .year-picker-calendar .rdp-dropdowns > span:first-child {
+  color: #fff !important;
+}
+
+.year-picker-calendar .rdp-dropdowns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  width: auto;
+}
+.year-picker-calendar .rdp-dropdown_root {
+  display: flex;
+  width: auto;
+}
+.year-picker-calendar .rdp-dropdown_root span {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* hide the yaxis last child grid line */
+.apexcharts-grid-borders .apexcharts-gridline:last-child {
+  display: none !important;
+}
+
+.spending-chart .active-month {
+  position: relative !important;
+  font-weight: 700 !important;
+  fill: #1a202c !important;
+  font-size: 12px !important;
+}
+
+.spending-chart .month-pill {
+  position: relative !important;
+  fill: #3232321a !important;
+  border-radius: 4px !important;
+  -webkit-border-radius: 4px !important;
+  -moz-border-radius: 4px !important;
+  -ms-border-radius: 4px !important;
+  -o-border-radius: 4px !important;
+  background-color: #3232321a !important;
+}
+/* dark mode spending chart label css */
+html.dark .spending-chart .active-month {
+  fill: #fff !important;
+}
+
+/* responsive spending chart */
+@media screen and (max-width: 576px) {
+  .spending-chart .active-month {
+    font-size: 10px !important;
+  }
+}
