@@ -63,7 +63,7 @@ export const transactions = [
         date: "Jan 04, 2022",
         amount: "$2,000.00",
         status: "Pending",
-        statusDotsBg: "bg-yellow-500/10",
+        statusDotsBg: "bg-yellow-500/20",
     },
     {
         id: 3,

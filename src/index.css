@@ -103,7 +103,8 @@ html.dark .react-datepicker__current-month {
 }
 
 .react-datepicker__day {
-  color: #1a202c !important;
+  /* color: #1a202c !important; */
+  color: #fff !important;
   font-size: 13px !important;
   border-radius: 8px !important;
   transition: all 0.15s ease;
@@ -210,7 +211,14 @@ html.dark .year-picker-calendar .rdp-dropdowns > span:first-child {
   background-color: #3232321a !important;
 }
 /* dark mode spending chart label css */
-html.dark .spending-chart .active-month {
+html.dark .spending-chart .active-month,
+html.dark .apexcharts-text.apexcharts-xaxis-label,
+html.dark .apexcharts-text.apexcharts-yaxis-label {
+  fill: #fff !important;
+}
+
+html.dark .apexcharts-text.apexcharts-datalabel-label,
+html.dark .apexcharts-text.apexcharts-datalabel-value {
   fill: #fff !important;
 }
 

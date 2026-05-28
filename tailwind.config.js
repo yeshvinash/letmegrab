@@ -1,3 +1,5 @@
+import tailwindcssAnimate from "tailwindcss-animate";
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -53,7 +55,43 @@ export default {
       boxShadow: {
         primary: "0px 4px 4px 0px rgba(64, 161, 152, 0.25)",
       },
+      keyframes: {
+        "letmegrab-spin": {
+          to: { transform: "rotate(360deg)" },
+        },
+        "letmegrab-spin-reverse": {
+          to: { transform: "rotate(-360deg)" },
+        },
+        "letmegrab-pulse": {
+          "0%, 100%": {
+            opacity: "0.6",
+            transform: "translate(-50%, -50%) scale(0.85)",
+          },
+          "50%": {
+            opacity: "1",
+            transform: "translate(-50%, -50%) scale(1.15)",
+          },
+        },
+        "preloader-enter": {
+          "0%": {
+            opacity: "0",
+            transform: "translateY(8px) scale(0.96)",
+          },
+          "100%": {
+            opacity: "1",
+            transform: "translateY(0) scale(1)",
+          },
+        },
+      },
+      animation: {
+        "letmegrab-spin": "letmegrab-spin 1s linear infinite",
+        "letmegrab-spin-reverse": "letmegrab-spin-reverse 0.85s linear infinite",
+        "letmegrab-pulse": "letmegrab-pulse 1.2s ease-in-out infinite",
+        "preloader-enter": "preloader-enter 0.45s ease-out",
+      },
     },
   },
-  plugins: [],
+  plugins: [
+    tailwindcssAnimate,
+  ],
 };
